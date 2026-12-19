@@ -1,0 +1,156 @@
+{
+  "last_sync_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+  "docs_mode": "llm",
+  "docs_enabled": true,
+  "total_pages": 10,
+  "run_mode": "standard",
+  "git_tier": "full",
+  "git_history_version": 6,
+  "git_history_coverage": {
+    "eligible_files": 5,
+    "files_with_history": 5,
+    "unavailable_files": 0,
+    "retained_commits": 5,
+    "per_file_limit": 5000,
+    "global_commits": 1,
+    "deep_commits": 0,
+    "recent_files": 5,
+    "deep_files": 0,
+    "fallback_files": 0,
+    "complete_through_depth": 1,
+    "workers": 1
+  },
+  "index_scope": {
+    "version": 1,
+    "run_mode": "standard",
+    "content_provenance": "model",
+    "git_tier": "full",
+    "git_commit_cap": 5000,
+    "git_history_coverage": {
+      "eligible_files": 5,
+      "files_with_history": 5,
+      "unavailable_files": 0,
+      "retained_commits": 5,
+      "per_file_limit": 5000,
+      "global_commits": 1,
+      "deep_commits": 0,
+      "recent_files": 5,
+      "deep_files": 0,
+      "fallback_files": 0,
+      "complete_through_depth": 1,
+      "workers": 1
+    },
+    "dropped_files": {
+      "generated": {
+        "count": 0,
+        "paths": [],
+        "truncated": false
+      }
+    },
+    "test_run": false,
+    "file_pages": {
+      "configured_cap": null,
+      "effective_cap": null,
+      "eligible": 4,
+      "generated": 4,
+      "omitted": 0
+    },
+    "analysis": {
+      "unavailable": [],
+      "skipped": []
+    },
+    "upgrade": {
+      "status": "not_applicable",
+      "retryable": false,
+      "completed_stages": [],
+      "next_stage": "generation"
+    },
+    "provider": {
+      "name": "opencode",
+      "model": "opencode/default",
+      "embedder": "mock",
+      "reused": false,
+      "model_cost_possible": true
+    },
+    "search": {
+      "full_text": "available",
+      "semantic": "unavailable",
+      "next_command": "repowise reindex --embedder ollama"
+    }
+  },
+  "decision_mining": {
+    "adr": {
+      "last_success_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_run_at": "2026-12-19T10:56:36+00:00",
+      "last_run_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_status": "ok"
+    },
+    "comment": {
+      "last_success_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_run_at": "2026-12-19T10:56:36+00:00",
+      "last_run_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_status": "ok"
+    },
+    "git_archaeology": {
+      "last_success_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_run_at": "2026-12-19T10:56:36+00:00",
+      "last_run_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_status": "ok"
+    },
+    "inline_marker": {
+      "last_success_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_run_at": "2026-12-19T10:56:36+00:00",
+      "last_run_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_status": "ok"
+    },
+    "pr": {
+      "last_success_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_run_at": "2026-12-19T10:56:36+00:00",
+      "last_run_commit": "729958ab52a26118eca26fd37fba4e9ac6d0b42a",
+      "last_status": "ok"
+    }
+  },
+  "include_submodules": false,
+  "graph_update": {
+    "enabled": true,
+    "mode": "full",
+    "reason": "initial full graph build; incremental cache primed",
+    "files": []
+  },
+  "phase_timings": {
+    "detect_changes": 0.01,
+    "run": 9.14
+  },
+  "knowledge_graph": {
+    "version": "1.0.0",
+    "node_count": 11,
+    "layer_count": 3,
+    "tour_steps": 3,
+    "has_summaries": true,
+    "fingerprint": "8bacbfe72e7f989c"
+  },
+  "config_fingerprint": "83bf59258ea8ebc2cae32e7101132eec9c762488965dc7b8d07d7705da570b5d",
+  "config_dependency_fingerprints": {
+    "traversal": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "git_history": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "health": "594e0c42a3a22127976d1564801ee46ca91f3d761eb56819f9da91ba062024ad",
+    "generation": "0c9eedf0cd0c7716f182734886a2d96fb4b764bfc5b7940dd846d761b884664d",
+    "state_only": "95ad1135435593b89cb280b27f3545da9b17406296cf526930c517b4def007e2",
+    "other": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  "provider_choice_reviewed": true,
+  "health_analyzer_version": 48,
+  "security_scanner_version": 10,
+  "renderer_fingerprint": "4507e2bd8f84179171b704391355116b8b82da3eaf63762744d8f406a8860cb2:9e4fbceba77428dafd3ffa2fa40db2f2d5c64561f828e279b282062611acaca2",
+  "last_full_rescore_at": 1796815549.0,
+  "store_format_version": 3,
+  "written_by_version": "0.64.1",
+  "provider": "opencode",
+  "model": "opencode/default",
+  "total_tokens": 56551,
+  "onboarding_slots_offered": [
+    "active_landscape",
+    "getting_started",
+    "how_it_works"
+  ]
+}
