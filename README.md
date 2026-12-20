@@ -1,3 +1,3 @@
-# styx
+# Styx
 
 A new Flutter project.

@@ -9,12 +9,31 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  forui: ^0.28.1
+  forui_phosphor: ^0.28.0
   material_ui: ^1.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  forui_cli: ^0.28.0
 
 flutter:
   uses-material-design: true
+  fonts:
+    - family: Bookerly
+      fonts:
+        - asset: ./lib/assets/fonts/bookerly_light.ttf
+          weight: 300
+    - family: CalSans
+      fonts:
+        - asset: ./lib/assets/fonts/calsans.ttf
+    - family: Manrope
+      fonts:
+        - asset: ./lib/assets/fonts/manrope.ttf
+    - family: Noto Sans
+      fonts:
+        - asset: assets/fonts/Noto_Sans/NotoSans.ttf
+        - asset: assets/fonts/Noto_Sans/NotoSans-Italic.ttf
+          style: italic

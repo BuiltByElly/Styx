@@ -155,7 +155,8 @@
         "config",
         "low_signal_summary"
       ],
-      "summary": "Configuration file: opencode.json."
+      "summary": "Configuration file: opencode.json.",
+      "primaryOwner": "Elly"
     },
     {
       "id": "file:pubspec.yaml",
