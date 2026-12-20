@@ -43,11 +43,11 @@ FThemeData get lightTheme {
   );
 }
 
-FThemeData get darkTheme {
+FThemeData get mainTheme {
   // Change this to false to use the desktop variant of this theme.
   const touch = true;
 
-  final colors = darkColors;
+  final colors = mainColors;
 
   final typography = _typography(colors: colors, touch: touch);
 

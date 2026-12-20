@@ -24,24 +24,38 @@ final FColors lightColors = FColors(
   extensions: const [AppColors()],
 );
 
-final FColors darkColors = FColors(
+final FColors mainColors = FColors(
   brightness: .dark,
   systemOverlayStyle: .light,
-  barrier: Color(0x7A000000),
-  background: Color(0xFF0A0A0A),
-  foreground: Color(0xFFFAFAFA),
-  primary: Color(0xFF016630),
-  primaryForeground: Color(0xFFF0FDF4),
-  secondary: Color(0xFF262626),
-  secondaryForeground: Color(0xFFFAFAFA),
-  muted: Color(0xFF262626),
-  mutedForeground: Color(0xFFA1A1A1),
-  destructive: Color(0xFFFF6467),
-  destructiveForeground: Color(0xFFFAFAFA),
-  error: Color(0xFFFF6467),
-  errorForeground: Color(0xFFFAFAFA),
-  card: Color(0xFF171717),
-  border: Color(0x1AFFFFFF),
+
+  barrier: const Color(0xFF171514),
+
+  // Main surfaces
+  background: const Color(0x99000000),
+  foreground: const Color(0xFFF0FFEB),
+  card: const Color(0xFF0C0A09),
+
+  // Brand / primary actions
+  primary: const Color(0xFF3DF500),
+  primaryForeground: const Color(0xFF0C0A09),
+
+  // Secondary surfaces
+  secondary: const Color(0xFF211F1D),
+  secondaryForeground: const Color(0xFFF0FFEB),
+
+  // Muted elements
+  muted: const Color(0xFF211F1D),
+  mutedForeground: const Color(0xFFA8A29E),
+
+  // Destructive / error
+  destructive: const Color(0xFFFF6467),
+  destructiveForeground: const Color(0xFFFAFAFA),
+  error: const Color(0xFFFF6467),
+  errorForeground: const Color(0xFFFAFAFA),
+
+  // Borders
+  border: const Color(0x26F0FFEB),
+
   extensions: const [AppColors()],
 );
 

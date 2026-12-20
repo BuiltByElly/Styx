@@ -4,7 +4,7 @@
     "servers": {
       "repowise": {
         "type": "local",
-        "command": ["repowise", "mcp"]
+        "command": ["repowise", "mcp", "/home/elly/Documents/Projects/styx"]
       }
     }
   }

@@ -32,8 +32,3 @@ flutter:
     - family: Manrope
       fonts:
         - asset: ./lib/assets/fonts/manrope.ttf
-    - family: Noto Sans
-      fonts:
-        - asset: assets/fonts/Noto_Sans/NotoSans.ttf
-        - asset: assets/fonts/Noto_Sans/NotoSans-Italic.ttf
-          style: italic

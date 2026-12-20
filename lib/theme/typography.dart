@@ -5,8 +5,8 @@ part of 'theme.dart';
 /// Typography tokens for the generated theme.
 FTypography _typography({required FColors colors, required bool touch}) =>
     FTypography(
-      display: _display(colors: colors, touch: touch),
-      body: _body(colors: colors, touch: touch, fontFamily: 'Noto Sans'),
+      display: _display(colors: colors, touch: touch, fontFamily: 'CalSans'),
+      body: _body(colors: colors, touch: touch, fontFamily: 'Manrope'),
     );
 
 /// The typographical tokens used for prominent text such as headings.
